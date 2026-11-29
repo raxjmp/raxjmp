@@ -40,8 +40,8 @@
 - Books📚
 - Musics 🎵
 
-##### Linux Distro, That i love most 💻
-[![My Skills](https://skillicons.dev/icons?i=arch,linux,debian)](https://skillicons.dev)
+##### Linux Distros, That i love most 💻
+[![My Skills](https://skillicons.dev/icons?i=arch,debian)](https://skillicons.dev)
 
 ##### My favortie text-editors 📑
 [![My Skills](https://skillicons.dev/icons?i=vim,vscode)](https://skillicons.dev)

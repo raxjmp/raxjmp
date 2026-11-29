@@ -14,8 +14,7 @@
 [![BuyMeACoffee](https://img.shields.io/badge/Buy%20Me%20a%20Coffee-ffdd00?style=for-the-badge&logo=buy-me-a-coffee&logoColor=black)](https://buymeacoffee.com/retrobreado)
 
 #### What will I publishing on my GitHub?
-- Tools For Cybersecurity 
-- Template For Bug Bounty Report 
+- Open source CLI/GUI tools
 - Code & Design Templates 
 
 <img width="312" height="436" alt="yoru-chainsaw-man" src="https://github.com/user-attachments/assets/b4ebd30d-d10c-43df-8adc-75dc17582a8b" />

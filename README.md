@@ -14,6 +14,7 @@
 [![BuyMeACoffee](https://img.shields.io/badge/Buy%20Me%20a%20Coffee-ffdd00?style=for-the-badge&logo=buy-me-a-coffee&logoColor=black)](https://buymeacoffee.com/retrobreado)
 
 #### What will I publishing on my GitHub?
+I wanted to publishing a open source projects on GitHub to show my skills
 - Open source CLI/GUI tools
 - Code & Design Templates 
 

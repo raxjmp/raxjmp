@@ -1,5 +1,7 @@
-<img width="6000" height="4000" alt="codingnotjustcodebutart" src="https://github.com/user-attachments/assets/e4b9865f-97a5-4fa3-b326-337dac1dbd23" />
+##### Markup Language And Programming Language, That i understand. 💻
+[![My Skills](https://skillicons.dev/icons?i=js,html,css,python,bash,c,cpp,php,java,nodejs,ruby,ts,react)](https://skillicons.dev)
 
+<img width="6000" height="4000" alt="codingnotjustcodebutart" src="https://github.com/user-attachments/assets/e4b9865f-97a5-4fa3-b326-337dac1dbd23" />
 
 ## <img src="https://komarev.com/ghpvc/?username=ahmadsofiangit&color=brightgreen" alt="watching_count" /> <img alt="GitHub" src="https://img.shields.io/badge/dynamic/json?logo=github&label=GitHub+Followers&labelColor=282c34&color=181717&query=%24.data.totalSubs&url=https%3A%2F%2Fapi.spencerwoo.com%2Fsubstats%2F%3Fsource%3Dgithub%26queryKey%3Dahmadsofiangit&longCache=true"/> 
 
@@ -21,9 +23,6 @@ my skills
 - Open source CLI/GUI tools
 - Code & Design Templates 
 - Game Assets 
-
-**Markup Language And Programming Language, That i understand. 💻**
-[![My Skills](https://skillicons.dev/icons?i=js,html,css,python,bash,c,cpp,php,java,nodejs,ruby,ts,react)](https://skillicons.dev)
 
 #### I'm Interested in 
 - Puzzle Games🎮🧩

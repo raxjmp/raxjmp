@@ -23,7 +23,6 @@ my skills
 - Open source CLI/GUI tools
 - Code & Design Templates 
 - Game Assets
-- Spreadsheet Templates
 
 #### I'm Interested in 
 - Puzzle Games🎮🧩
